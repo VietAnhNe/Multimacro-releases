@@ -1,0 +1,2 @@
+# Multimacro-releases
+AUTO-game
